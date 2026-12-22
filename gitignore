@@ -1,0 +1,20 @@
+# Android Studio / Gradle
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+
+# Modul app
+/app/build/
+/app/release/
+
+# Keystore (jangan di-commit)
+*.jks
+*.keystore
